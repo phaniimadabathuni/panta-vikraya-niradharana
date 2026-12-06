@@ -1,0 +1,18 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/history/*
+!data/raw/history/.gitkeep
+models/saved_models/*
+!models/saved_models/.gitkeep
+.env
+# secrets and local account data: never commit
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/dev_accounts.sqlite*
+*.sqlite
+*.sqlite3
+supabase/.temp/

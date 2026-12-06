@@ -1,0 +1,5 @@
+horizon_days,eligible,reason
+7,True,evaluable
+15,True,evaluable
+30,False,not evaluable: 28-day windows leave 0 origin days (need 10)
+60,False,not evaluable: 28-day windows leave 0 origin days (need 10)

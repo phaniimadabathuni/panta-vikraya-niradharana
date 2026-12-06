@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Sources
+    M[3 GitHub mirrors of data.gov.in] 
+    H[Optional long history<br/>download_history.py]
+    E[MSP and CPI files]
+  end
+  M --> R[(data/raw)]
+  H --> R
+  R --> C[data_collection.py] --> P[preprocessing.py] --> D[(data/processed)]
+  E --> P
+  E --> A
+  P --> Q[data_validation.py]
+  D --> A[eda.py / seasonal_analysis.py]
+  D --> G[greedy_analysis.py]
+  D --> F[forecasting.py + evaluation.py]
+  Q --> O[(outputs and models)]
+  A --> O
+  G --> O
+  F --> O
+  O --> UI[Streamlit dashboard]
+  D --> UI
+  FM[farmer_module.py] --> UI
+  TM[trader_module.py] --> UI

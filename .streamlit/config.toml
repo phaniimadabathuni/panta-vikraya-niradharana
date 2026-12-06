@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#2f6b3f"
+secondaryBackgroundColor = "#f3f1e7"
+
+[client]
+# hide developer-only buttons ("Deploy", rerun settings) from farmers and traders
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# serves dashboard/static/ (the bundled Noto Sans Telugu font) so Telugu renders the same everywhere, even offline
+enableStaticServing = true
+headless = true

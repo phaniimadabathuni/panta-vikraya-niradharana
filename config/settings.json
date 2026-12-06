@@ -1,0 +1,15 @@
+{
+  "price_unit": "INR per quintal",
+  "plausible_price_range": [800, 10000],
+  "outlier_robust_z": 5.0,
+  "min_obs_per_series": 30,
+  "complete_year_min_months": 10,
+  "complete_year_min_obs": 100,
+  "seasonality_min_years": 5,
+  "horizons_considered": [7, 15, 30, 60],
+  "target_tolerance_days": 2,
+  "min_training_span_days": 60,
+  "model_min_improvement_over_naive": 0.02,
+  "storage_defaults_note": "Illustrative starting values only. Replace with your own quotes.",
+  "illustrative_costs": {"storage_per_qtl_month": 15, "transport_per_qtl": 40, "handling_per_qtl": 20, "weight_loss_pct_month": 0.5, "interest_pct_year": 12}
+}

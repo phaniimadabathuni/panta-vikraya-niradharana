@@ -1,0 +1,38 @@
+[
+  {
+    "file": "mirror_a_herrrickshaw.csv.gz",
+    "rows": 3300,
+    "repository": "https://github.com/herrrickshaw/agri-commodity-tracker",
+    "commit": "9800141f22829a05743a342c2894be9d76b93e4a",
+    "source_path": "data/mandi_prices_snapshot.csv",
+    "retrieved": "2026-11-30",
+    "upstream": "data.gov.in / AGMARKNET (GODL-India)",
+    "repository_licence": "Apache-2.0",
+    "note": "data.gov.in resource 9ef84268; arrival_date is dd/mm/yyyy",
+    "sha256": "186deb4f112d7af591205d0230e93491b7de5de2557c7de62bf655305d1fcd6d"
+  },
+  {
+    "file": "mirror_b_aajkamandi.csv.gz",
+    "rows": 6477,
+    "repository": "https://github.com/yadulsthiray99/aajkamandi",
+    "commit": "29c89c6827a3cd6e9023bfabda21a0ca0418c002",
+    "source_path": "data/daily/*.json.gz",
+    "retrieved": "2026-11-30",
+    "upstream": "data.gov.in / AGMARKNET (GODL-India)",
+    "repository_licence": "not stated",
+    "note": "Arrival date taken from the file name (rows carry no date field)",
+    "sha256": "0bcc34831fa3b7dc97d26cd448c8ff589dba2ea246637fc6732e6df1403243d9"
+  },
+  {
+    "file": "mirror_c_vivekg7.csv.gz",
+    "rows": 580,
+    "repository": "https://github.com/vivekg7/mandi (branch: data)",
+    "commit": "c048fc7e2d0509154df7c0074781d7094506b518",
+    "source_path": "history/andhra-pradesh.json",
+    "retrieved": "2026-11-30",
+    "upstream": "data.gov.in / AGMARKNET (GODL-India)",
+    "repository_licence": "MIT",
+    "note": "Modal price only; min/max not in history file. Branch is force-pushed, so the commit may not stay available.",
+    "sha256": "c27a8ea160294cfad45f3bee985923df104d9ee060c04c2d1a17161072ce5941"
+  }
+]
